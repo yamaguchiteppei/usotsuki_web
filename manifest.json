@@ -1,0 +1,17 @@
+{
+  "name": "ウソつきは誰だ",
+  "short_name": "ウソつきは誰だ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ff5a3c",
+  "theme_color": "#ff5a3c",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
